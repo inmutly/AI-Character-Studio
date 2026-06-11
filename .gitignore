@@ -1,0 +1,22 @@
+# API Key 本地存储
+settings.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# 生成图片（太大，不上传；作品库本地保留）
+output/*.png
+
+# 临时文件
+tmp/
+*.tmp
